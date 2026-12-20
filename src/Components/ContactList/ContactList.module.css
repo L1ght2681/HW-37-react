@@ -1,0 +1,13 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  gap: 12px;
+  margin: 0;
+  padding: 10px 20px;
+  list-style: none;
+  border: 1px solid #0080ff;
+  background: linear-gradient(135deg, #283dd9, #738a1e);
+}
